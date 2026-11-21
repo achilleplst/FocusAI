@@ -276,22 +276,17 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 7. Audit Modal Logic
+    // 7. Audit — redirection directe Calendly
     window.openAuditModal = function(e) {
         if(e) e.preventDefault();
-        const modal = document.getElementById('auditModal');
-        if(modal) {
-            modal.classList.add('active');
-            document.body.style.overflow = 'hidden'; // Prevent background scroll
-            
-            // Close mobile menu if open
-            const bMenu = document.getElementById('burgerMenu');
-            const nLinks = document.getElementById('navLinks');
-            if(bMenu && bMenu.classList.contains('active')) {
-                bMenu.classList.remove('active');
-                nLinks.classList.remove('active');
-            }
+        // Close mobile menu if open
+        const bMenu = document.getElementById('burgerMenu');
+        const nLinks = document.getElementById('navLinks');
+        if(bMenu && bMenu.classList.contains('active')) {
+            bMenu.classList.remove('active');
+            nLinks.classList.remove('active');
         }
+        window.open('https://calendly.com/achilleplst/audit-gratuit', '_blank');
     };
 
     window.closeAuditModal = function() {
