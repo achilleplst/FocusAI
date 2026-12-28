@@ -1,57 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://focus-ai.studio/</loc>
-    <lastmod>2026-05-19</lastmod>
+    <loc>https://www.focus-ai.studio/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://focus-ai.studio/mentions-legales.html</loc>
-    <lastmod>2026-05-19</lastmod>
+    <loc>https://www.focus-ai.studio/automatiser-redaction-annonces-immobilieres.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://focus-ai.studio/politique-confidentialite.html</loc>
-    <lastmod>2026-05-19</lastmod>
+    <loc>https://www.focus-ai.studio/qualifier-demandes-acheteurs-vendeurs-ia.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://focus-ai.studio/cgv.html</loc>
-    <lastmod>2026-05-19</lastmod>
+    <loc>https://www.focus-ai.studio/connecter-ia-crm-immobilier.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://focus-ai.studio/blog.html</loc>
-    <lastmod>2026-05-19</lastmod>
+    <loc>https://www.focus-ai.studio/blog.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://focus-ai.studio/blog-qualification-leads.html</loc>
-    <lastmod>2026-05-19</lastmod>
+    <loc>https://www.focus-ai.studio/blog-qualification-leads.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://focus-ai.studio/blog-assistant-whatsapp.html</loc>
-    <lastmod>2026-05-19</lastmod>
+    <loc>https://www.focus-ai.studio/blog-assistant-whatsapp.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://focus-ai.studio/blog-roi-automatisation.html</loc>
-    <lastmod>2026-05-19</lastmod>
+    <loc>https://www.focus-ai.studio/blog-roi-automatisation.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://focus-ai.studio/blog-integrer-crm.html</loc>
-    <lastmod>2026-05-19</lastmod>
+    <loc>https://www.focus-ai.studio/blog-integrer-crm.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.focus-ai.studio/mentions-legales.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.focus-ai.studio/politique-confidentialite.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.focus-ai.studio/cgv.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>
